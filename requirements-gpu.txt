@@ -1,0 +1,8 @@
+# CUDA 12.6 GPU inference profile (mutually exclusive with requirements-cpu.txt; isolated in .venv-gpu).
+# Requires NVIDIA GPU with Compute Capability >= 7.0 and driver >= 550.54.14.
+# Install with platform constraints:
+#   Windows: pip install -r requirements-gpu.txt -c config\windows-cuda.txt
+#   Linux:   pip install -r requirements-gpu.txt -c config/linux-cuda.txt
+--find-links https://www.paddlepaddle.org.cn/packages/stable/cu126/paddlepaddle-gpu/
+-r requirements.txt
+paddlepaddle-gpu==3.2.2

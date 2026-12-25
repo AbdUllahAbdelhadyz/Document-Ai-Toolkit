@@ -1,0 +1,5 @@
+# Development, schema auditing, and notebook builder profile (additive on top of CPU or GPU env).
+# Install with matching platform constraints:
+#   .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt -c config\windows-cpu.txt
+jsonschema==4.26.0
+nbformat==5.10.4

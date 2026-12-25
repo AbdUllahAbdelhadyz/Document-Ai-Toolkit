@@ -1,0 +1,6 @@
+# CPU inference profile (mutually exclusive with requirements-gpu.txt).
+# Install with platform constraints:
+#   Windows: pip install -r requirements-cpu.txt -c config\windows-cpu.txt
+#   Linux:   pip install -r requirements-cpu.txt -c config/linux-cpu.txt
+-r requirements.txt
+paddlepaddle==3.2.2

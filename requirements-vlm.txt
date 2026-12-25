@@ -1,0 +1,12 @@
+# Optional isolated VLM worker profile (.venv-vlm or /content/hda_vlm; >= 10 GiB free CUDA VRAM).
+# Must remain isolated from PaddleOCR environments.
+# Install with: pip install -r requirements-vlm.txt -c config\vlm-constraints.txt
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.51.3
+accelerate==1.6.0
+huggingface-hub==0.36.2
+pillow==11.3.0
+numpy==1.26.4 ; python_version < "3.13"
+numpy==2.2.6 ; python_version == "3.13"

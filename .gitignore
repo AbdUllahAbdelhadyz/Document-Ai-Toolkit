@@ -1,0 +1,42 @@
+# Environments and caches
+.venv*/
+.uvcache/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Logs, locks, and OS metadata
+*.log
+logs/
+.windows.lock
+.workspace.lock
+.DS_Store
+Thumbs.db
+
+# Local datasets, model weights, backups, archives, and run outputs
+.local/
+.paddlex/
+data_sample/
+runs/
+backups/
+archive/
+*.zip
+*.tar.gz
+*.7z
+*.bak
+
+# Local/private gallery samples (keep public assets/samples/synthetic_demo/ tracked)
+assets/samples/local/
+
+# Private development reports, audit reports, planning docs, and benchmark manifests
+reports/
+development/
+development_quality/
+critical_comparison/
+DATA_ENGINEERING_HANDOVER_REPORT.md
+*_REPORT.md
+config/benchmark_manifest.json
+config/development_hashes.json

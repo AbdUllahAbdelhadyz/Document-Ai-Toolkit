@@ -1,0 +1,145 @@
+{
+  "page_id": "p_2a2e3f9175ba3ca99afa",
+  "filename": "synthetic_spec_001.png",
+  "sha256": "58b86e14509442c47b63622022c999dbc8f0f49a4c39ba0a65b403111ebf7c66",
+  "reviewed": true,
+  "text": "TECHNICAL COMPONENT SCHEDULE\n14\nLABORATORY FLUIDICS & GAUGE ASSEMBLIES\nStandard brass and borosilicate assemblies calibrated for general benchtop testing.\nVerify pressure ratings and coupling dimensions against the inspection table below.\n101\n102\n101a. Rotary Pressure Gauge, brass case, 4 in. dial, Fig. 101\n$45.00\n101b. Mounting Flange Adapter, 2 in. bore\n12.50\n102a. Differential U-Tube Manometer, 18 in. scale, Fig. 102\n68.00\nOPERATING TOLERANCE TABLE\nModel\nOperating Range\nMax Pressure\nSeries 101\n0 to 120 psi\n150 psi\nSeries 102\n0 to 18 in.\n35 psi\nAdapter 101b\n2 in. coupling\n180 psi",
+  "text_blocks": [
+    {
+      "id": "gt_b1",
+      "bbox": [110, 60, 513, 97],
+      "type": "running_header",
+      "order": 1
+    },
+    {
+      "id": "gt_b2",
+      "bbox": [1039, 60, 1066, 92],
+      "type": "page_number",
+      "order": 2
+    },
+    {
+      "id": "gt_b3",
+      "bbox": [110, 125, 898, 164],
+      "type": "heading",
+      "order": 3
+    },
+    {
+      "id": "gt_b4",
+      "bbox": [110, 183, 964, 253],
+      "type": "paragraph",
+      "order": 4
+    },
+    {
+      "id": "gt_b5",
+      "bbox": [277, 520, 318, 544],
+      "type": "figure_reference",
+      "order": 5
+    },
+    {
+      "id": "gt_b6",
+      "bbox": [838, 520, 881, 557],
+      "type": "figure_reference",
+      "order": 6
+    },
+    {
+      "id": "gt_b7",
+      "bbox": [110, 814, 516, 855],
+      "type": "heading",
+      "order": 7
+    }
+  ],
+  "lines": [
+    {
+      "id": "gt_ref_101",
+      "bbox": [277, 520, 318, 544]
+    },
+    {
+      "id": "gt_ref_102",
+      "bbox": [838, 520, 881, 557]
+    }
+  ],
+  "figures": [
+    {
+      "id": "gt_f1",
+      "bbox": [180, 290, 420, 505],
+      "reference": "101"
+    },
+    {
+      "id": "gt_f2",
+      "bbox": [730, 290, 990, 495],
+      "reference": "102"
+    }
+  ],
+  "symbols": [],
+  "catalog_entries": [
+    {
+      "id": "gt_e1",
+      "bbox": [110, 610, 1058, 649],
+      "numeric": {
+        "item_number": "101a",
+        "price": "45.00",
+        "currency": "$"
+      }
+    },
+    {
+      "id": "gt_e2",
+      "bbox": [110, 662, 1046, 700],
+      "numeric": {
+        "item_number": "101b",
+        "price": "12.50",
+        "currency": "$"
+      }
+    },
+    {
+      "id": "gt_e3",
+      "bbox": [110, 714, 1047, 753],
+      "numeric": {
+        "item_number": "102a",
+        "price": "68.00",
+        "currency": "$"
+      }
+    }
+  ],
+  "tables": [
+    {
+      "id": "gt_t1",
+      "bbox": [110, 870, 1080, 1190],
+      "spans": [
+        [0, 0, 1, 1],
+        [0, 1, 1, 1],
+        [0, 2, 1, 1],
+        [1, 0, 1, 1],
+        [1, 1, 1, 1],
+        [1, 2, 1, 1],
+        [2, 0, 1, 1],
+        [2, 1, 1, 1],
+        [2, 2, 1, 1],
+        [3, 0, 1, 1],
+        [3, 1, 1, 1],
+        [3, 2, 1, 1]
+      ],
+      "numeric": {
+        "0,0": "Model",
+        "0,1": "Operating Range",
+        "0,2": "Max Pressure",
+        "1,0": "Series 101",
+        "1,1": "0 to 120 psi",
+        "1,2": "150 psi",
+        "2,0": "Series 102",
+        "2,1": "0 to 18 in.",
+        "2,2": "35 psi",
+        "3,0": "Adapter 101b",
+        "3,1": "2 in. coupling",
+        "3,2": "180 psi"
+      }
+    }
+  ],
+  "relationships": [
+    ["gt_f1", "printed_reference", "gt_ref_101"],
+    ["gt_f1", "catalog", "gt_e1"],
+    ["gt_f2", "printed_reference", "gt_ref_102"],
+    ["gt_f2", "catalog", "gt_e3"],
+    ["gt_t1", "heading", "gt_b7"]
+  ],
+  "notes": "SYNTHETIC PIPELINE VERIFICATION FIXTURE ONLY (programmatic render_synthetic_document specification page). Do NOT cite as historical document ground-truth accuracy."
+}

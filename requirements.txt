@@ -1,0 +1,13 @@
+# Shared core dependencies (64-bit CPython 3.10-3.13).
+# Select exactly one Paddle backend via requirements-cpu.txt or requirements-gpu.txt (never both).
+paddleocr==3.3.2
+paddlex[ocr]==3.3.13
+numpy==1.26.4 ; python_version < "3.13"
+numpy==2.2.6 ; python_version == "3.13"
+opencv-contrib-python==4.10.0.84
+pydantic==2.11.9
+pillow==11.3.0
+psutil==7.0.0
+rapidfuzz==3.14.3
+requests==2.34.2
+huggingface-hub==2.7.0

@@ -1,0 +1,1730 @@
+{
+  "blank": "nonblank",
+  "catalog_entries": [
+    {
+      "bbox": [
+        109,
+        610,
+        1058,
+        649
+      ],
+      "currency": "$",
+      "currency_evidence": [
+        "l19"
+      ],
+      "currency_source": "printed",
+      "description": "Rotary Pressure Gauge, brass case, 4 in. dial, Fig. 101",
+      "figure_reference": "101",
+      "id": "e1",
+      "item_number": "101a",
+      "line_ids": [
+        "l4",
+        "l19"
+      ],
+      "measurements": [
+        {
+          "alternatives": [],
+          "line_id": "l4",
+          "review": true,
+          "text": "4 in.",
+          "unit": "in",
+          "value": "4"
+        }
+      ],
+      "price": "45.00",
+      "price_text": "$45.00",
+      "product_name": "Rotary Pressure Gauge, brass case",
+      "product_source": [
+        "l4"
+      ],
+      "review": true,
+      "text": "101a. Rotary Pressure Gauge, brass case, 4 in. dial, Fig. 101 $45.00",
+      "units": "in"
+    },
+    {
+      "bbox": [
+        109,
+        662,
+        1046,
+        700
+      ],
+      "currency": "$",
+      "currency_evidence": [
+        "l19"
+      ],
+      "currency_source": "inferred_column",
+      "description": "Mounting Flange Adapter, 2 in. bore",
+      "figure_reference": null,
+      "id": "e2",
+      "item_number": "101b",
+      "line_ids": [
+        "l6",
+        "l23"
+      ],
+      "measurements": [
+        {
+          "alternatives": [],
+          "line_id": "l6",
+          "review": true,
+          "text": "2 in.",
+          "unit": "in",
+          "value": "2"
+        }
+      ],
+      "price": "12.50",
+      "price_text": "12.50",
+      "product_name": "Mounting Flange Adapter",
+      "product_source": [
+        "l6"
+      ],
+      "review": true,
+      "text": "101b. Mounting Flange Adapter, 2 in. bore 12.50",
+      "units": "in"
+    },
+    {
+      "bbox": [
+        108,
+        714,
+        1047,
+        753
+      ],
+      "currency": "$",
+      "currency_evidence": [
+        "l19"
+      ],
+      "currency_source": "inferred_column",
+      "description": "Differential U-Tube Manometer, 18 in. scale, Fig. 102",
+      "figure_reference": "102",
+      "id": "e3",
+      "item_number": "102a",
+      "line_ids": [
+        "l5",
+        "l21"
+      ],
+      "measurements": [
+        {
+          "alternatives": [],
+          "line_id": "l5",
+          "review": true,
+          "text": "18 in.",
+          "unit": "in",
+          "value": "18"
+        }
+      ],
+      "price": "68.00",
+      "price_text": "68.00",
+      "product_name": "Differential U-Tube Manometer",
+      "product_source": [
+        "l5"
+      ],
+      "review": true,
+      "text": "102a. Differential U-Tube Manometer, 18 in. scale, Fig. 102 68.00",
+      "units": "in"
+    }
+  ],
+  "duplicate_of": null,
+  "errors": [],
+  "excluded_ocr": [
+    {
+      "bbox": [
+        922,
+        315,
+        930,
+        335
+      ],
+      "category": "suppressed",
+      "id": "l33",
+      "reason": "weak or oversized isolated glyph on equipment ink",
+      "text": null
+    },
+    {
+      "bbox": [
+        727,
+        334,
+        816,
+        441
+      ],
+      "category": "suppressed",
+      "id": "l31",
+      "reason": "weak or oversized isolated glyph on equipment ink",
+      "text": null
+    },
+    {
+      "bbox": [
+        762,
+        352,
+        960,
+        429
+      ],
+      "category": "suppressed",
+      "id": "l30",
+      "reason": "weak or oversized isolated glyph on equipment ink",
+      "text": null
+    },
+    {
+      "bbox": [
+        890,
+        474,
+        901,
+        480
+      ],
+      "category": "suppressed",
+      "id": "l32",
+      "reason": "weak or oversized isolated glyph on equipment ink",
+      "text": null
+    }
+  ],
+  "figures": [
+    {
+      "bbox": [
+        169,
+        279,
+        432,
+        517
+      ],
+      "caption": null,
+      "crop": "figures/p_2a2e3f9175ba3ca99afa_f1.png",
+      "description": "Rotary Pressure Gauge, brass case.",
+      "description_entry": "e1",
+      "description_source": "linked_catalog_text",
+      "id": "f1",
+      "method": "connected ink",
+      "needs_vlm": true,
+      "reference": "101",
+      "reference_line": "l24",
+      "review": true
+    },
+    {
+      "bbox": [
+        719,
+        279,
+        1002,
+        507
+      ],
+      "caption": null,
+      "crop": "figures/p_2a2e3f9175ba3ca99afa_f2.png",
+      "description": "Differential U-Tube Manometer.",
+      "description_entry": "e3",
+      "description_source": "linked_catalog_text",
+      "id": "f2",
+      "method": "connected ink",
+      "needs_vlm": true,
+      "reference": "102",
+      "reference_line": "l25",
+      "review": true
+    }
+  ],
+  "filename": "synthetic_spec_001.png",
+  "height": 1600,
+  "image": "originals/58b86e14509442c47b63622022c999dbc8f0f49a4c39ba0a65b403111ebf7c66.png",
+  "lines": [
+    {
+      "alternative_count": 2,
+      "bbox": [
+        1039,
+        61,
+        1066,
+        92
+      ],
+      "id": "l26",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9999706745147705,
+      "text": "14"
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        108,
+        58,
+        513,
+        97
+      ],
+      "id": "l8",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9917436838150024,
+      "text": "TECHNICAL COMPONENT SCHEDULE"
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        109,
+        130,
+        898,
+        164
+      ],
+      "id": "l3",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9897123575210571,
+      "text": "LABORATORY FLUIDICS & GAUGE ASSEMBLIES"
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        108,
+        183,
+        963,
+        221
+      ],
+      "id": "l2",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9921444058418274,
+      "text": "Standard brass and borosilicate assemblies calibrated for general benchtop testing."
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        108,
+        220,
+        964,
+        253
+      ],
+      "id": "l1",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9899386763572693,
+      "text": "Verify pressure ratings and coupling dimensions against the inspection table below."
+    },
+    {
+      "alternative_count": 0,
+      "bbox": [
+        792,
+        314,
+        800,
+        338
+      ],
+      "id": "l29",
+      "reason": "possible figure annotation retained",
+      "review": true,
+      "score": 0.13636723160743713,
+      "text": "\""
+    },
+    {
+      "alternative_count": 0,
+      "bbox": [
+        297,
+        365,
+        321,
+        384
+      ],
+      "id": "l27",
+      "reason": "possible figure annotation retained",
+      "review": true,
+      "score": 0.5069032907485962,
+      "text": "200o0"
+    },
+    {
+      "alternative_count": 0,
+      "bbox": [
+        235,
+        393,
+        256,
+        420
+      ],
+      "id": "l28",
+      "reason": "possible figure annotation retained",
+      "review": true,
+      "score": 0.5585183501243591,
+      "text": "Peovereom"
+    },
+    {
+      "alternative_count": 6,
+      "bbox": [
+        277,
+        521,
+        318,
+        544
+      ],
+      "id": "l24",
+      "reason": "printed reference aligned with illustration edge",
+      "review": false,
+      "score": 0.9999712109565735,
+      "text": "101"
+    },
+    {
+      "alternative_count": 5,
+      "bbox": [
+        838,
+        522,
+        881,
+        557
+      ],
+      "id": "l25",
+      "reason": "printed reference aligned with illustration edge",
+      "review": false,
+      "score": 0.9999807476997375,
+      "text": "102"
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        109,
+        610,
+        737,
+        646
+      ],
+      "id": "l4",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9833323359489441,
+      "text": "101a. Rotary Pressure Gauge, brass case, 4 in. dial, Fig. 101"
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        982,
+        611,
+        1058,
+        649
+      ],
+      "id": "l19",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9999892115592957,
+      "text": "$45.00"
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        109,
+        662,
+        543,
+        698
+      ],
+      "id": "l6",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9883873462677002,
+      "text": "101b. Mounting Flange Adapter, 2 in. bore"
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        982,
+        662,
+        1046,
+        700
+      ],
+      "id": "l23",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.999960720539093,
+      "text": "12.50"
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        108,
+        715,
+        715,
+        748
+      ],
+      "id": "l5",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9970860481262207,
+      "text": "102a. Differential U-Tube Manometer, 18 in. scale, Fig. 102"
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        980,
+        714,
+        1047,
+        753
+      ],
+      "id": "l21",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9999311566352844,
+      "text": "68.00"
+    },
+    {
+      "alternative_count": 2,
+      "bbox": [
+        108,
+        814,
+        516,
+        855
+      ],
+      "id": "l7",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9995647668838501,
+      "text": "OPERATING TOLERANCE TABLE"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        126,
+        893,
+        187,
+        918
+      ],
+      "id": "l22",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9998738169670105,
+      "text": "Model"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        737,
+        894,
+        865,
+        918
+      ],
+      "id": "l10",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9998819231987,
+      "text": "Max Pressure"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        377,
+        894,
+        534,
+        921
+      ],
+      "id": "l9",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9999610781669617,
+      "text": "Operating Range"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        125,
+        974,
+        227,
+        1009
+      ],
+      "id": "l14",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.996031641960144,
+      "text": "Series 101"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        374,
+        973,
+        489,
+        1011
+      ],
+      "id": "l13",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9936599731445312,
+      "text": "0 to 120 psi"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        735,
+        974,
+        810,
+        1012
+      ],
+      "id": "l18",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.999122142791748,
+      "text": "150 psi"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        376,
+        1053,
+        470,
+        1078
+      ],
+      "id": "l16",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9952688813209534,
+      "text": "0 to 18 in."
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        126,
+        1054,
+        228,
+        1089
+      ],
+      "id": "l15",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9771308898925781,
+      "text": "Series 102"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        732,
+        1052,
+        800,
+        1094
+      ],
+      "id": "l20",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9991016983985901,
+      "text": "35 psi"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        128,
+        1135,
+        251,
+        1159
+      ],
+      "id": "l12",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9998331665992737,
+      "text": "Adapter 101b"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        736,
+        1132,
+        809,
+        1162
+      ],
+      "id": "l17",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9997227787971497,
+      "text": "180 psi"
+    },
+    {
+      "alternative_count": 3,
+      "bbox": [
+        372,
+        1131,
+        500,
+        1174
+      ],
+      "id": "l11",
+      "reason": "selected on alignment, completeness, agreement and score",
+      "review": false,
+      "score": 0.9856042861938477,
+      "text": "2 in. coupling"
+    }
+  ],
+  "order_verified": false,
+  "page_id": "p_2a2e3f9175ba3ca99afa",
+  "price_lists": [
+    {
+      "bbox": [
+        108,
+        610,
+        1058,
+        753
+      ],
+      "cells": [
+        {
+          "bbox": [
+            109,
+            610,
+            737,
+            646
+          ],
+          "colspan": 1,
+          "column": 0,
+          "line_ids": [
+            "l4"
+          ],
+          "row": 0,
+          "rowspan": 1,
+          "text": "101a"
+        },
+        {
+          "bbox": [
+            109,
+            610,
+            737,
+            646
+          ],
+          "colspan": 1,
+          "column": 1,
+          "line_ids": [
+            "l4"
+          ],
+          "row": 0,
+          "rowspan": 1,
+          "text": "Rotary Pressure Gauge, brass case, 4 in. dial, Fig. 101"
+        },
+        {
+          "bbox": [
+            982,
+            611,
+            1058,
+            649
+          ],
+          "colspan": 1,
+          "column": 2,
+          "line_ids": [
+            "l19"
+          ],
+          "row": 0,
+          "rowspan": 1,
+          "text": "$45.00"
+        },
+        {
+          "bbox": [
+            109,
+            662,
+            543,
+            698
+          ],
+          "colspan": 1,
+          "column": 0,
+          "line_ids": [
+            "l6"
+          ],
+          "row": 1,
+          "rowspan": 1,
+          "text": "101b"
+        },
+        {
+          "bbox": [
+            109,
+            662,
+            543,
+            698
+          ],
+          "colspan": 1,
+          "column": 1,
+          "line_ids": [
+            "l6"
+          ],
+          "row": 1,
+          "rowspan": 1,
+          "text": "Mounting Flange Adapter, 2 in. bore"
+        },
+        {
+          "bbox": [
+            982,
+            662,
+            1046,
+            700
+          ],
+          "colspan": 1,
+          "column": 2,
+          "line_ids": [
+            "l23"
+          ],
+          "row": 1,
+          "rowspan": 1,
+          "text": "12.50"
+        },
+        {
+          "bbox": [
+            108,
+            715,
+            715,
+            748
+          ],
+          "colspan": 1,
+          "column": 0,
+          "line_ids": [
+            "l5"
+          ],
+          "row": 2,
+          "rowspan": 1,
+          "text": "102a"
+        },
+        {
+          "bbox": [
+            108,
+            715,
+            715,
+            748
+          ],
+          "colspan": 1,
+          "column": 1,
+          "line_ids": [
+            "l5"
+          ],
+          "row": 2,
+          "rowspan": 1,
+          "text": "Differential U-Tube Manometer, 18 in. scale, Fig. 102"
+        },
+        {
+          "bbox": [
+            980,
+            714,
+            1047,
+            753
+          ],
+          "colspan": 1,
+          "column": 2,
+          "line_ids": [
+            "l21"
+          ],
+          "row": 2,
+          "rowspan": 1,
+          "text": "68.00"
+        }
+      ],
+      "columns": [
+        "item_number",
+        "description",
+        "price"
+      ],
+      "entry_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "id": "pl1",
+      "review": true
+    }
+  ],
+  "printed_page_number": "14",
+  "relationships": [
+    {
+      "evidence": "near drawing edge",
+      "kind": "printed_reference",
+      "review": true,
+      "source": "f1",
+      "target": "l24"
+    },
+    {
+      "evidence": "explicit figure reference",
+      "kind": "catalog",
+      "review": true,
+      "source": "f1",
+      "target": "e1"
+    },
+    {
+      "evidence": "near drawing edge",
+      "kind": "printed_reference",
+      "review": true,
+      "source": "f2",
+      "target": "l25"
+    },
+    {
+      "evidence": "explicit figure reference",
+      "kind": "catalog",
+      "review": true,
+      "source": "f2",
+      "target": "e3"
+    },
+    {
+      "evidence": "nearest aligned preceding heading",
+      "kind": "heading",
+      "review": true,
+      "source": "t1",
+      "target": "b16"
+    }
+  ],
+  "review": true,
+  "review_reason": "Unverified extraction",
+  "review_required": true,
+  "schema_version": "1.0",
+  "sha256": "58b86e14509442c47b63622022c999dbc8f0f49a4c39ba0a65b403111ebf7c66",
+  "status": "complete",
+  "symbols": [],
+  "tables": [
+    {
+      "bbox": [
+        107,
+        866,
+        1080,
+        1190
+      ],
+      "cells": [
+        {
+          "bbox": [
+            109,
+            870,
+            372,
+            945
+          ],
+          "colspan": 1,
+          "column": 0,
+          "line_ids": [
+            "l22"
+          ],
+          "row": 0,
+          "rowspan": 1,
+          "text": "Model"
+        },
+        {
+          "bbox": [
+            350,
+            869,
+            727,
+            944
+          ],
+          "colspan": 1,
+          "column": 1,
+          "line_ids": [
+            "l9"
+          ],
+          "row": 0,
+          "rowspan": 1,
+          "text": "Operating Range"
+        },
+        {
+          "bbox": [
+            715,
+            869,
+            1058,
+            947
+          ],
+          "colspan": 1,
+          "column": 2,
+          "line_ids": [
+            "l10"
+          ],
+          "row": 0,
+          "rowspan": 1,
+          "text": "Max Pressure"
+        },
+        {
+          "bbox": [
+            109,
+            945,
+            361,
+            1027
+          ],
+          "colspan": 1,
+          "column": 0,
+          "line_ids": [
+            "l14"
+          ],
+          "row": 1,
+          "rowspan": 1,
+          "text": "Series 101"
+        },
+        {
+          "bbox": [
+            357,
+            947,
+            722,
+            1027
+          ],
+          "colspan": 1,
+          "column": 1,
+          "line_ids": [
+            "l13"
+          ],
+          "row": 1,
+          "rowspan": 1,
+          "text": "0 to 120 psi"
+        },
+        {
+          "bbox": [
+            712,
+            947,
+            1076,
+            1027
+          ],
+          "colspan": 1,
+          "column": 2,
+          "line_ids": [
+            "l18"
+          ],
+          "row": 1,
+          "rowspan": 1,
+          "text": "150 psi"
+        },
+        {
+          "bbox": [
+            109,
+            1033,
+            361,
+            1108
+          ],
+          "colspan": 1,
+          "column": 0,
+          "line_ids": [
+            "l15"
+          ],
+          "row": 2,
+          "rowspan": 1,
+          "text": "Series 102"
+        },
+        {
+          "bbox": [
+            352,
+            1030,
+            719,
+            1111
+          ],
+          "colspan": 1,
+          "column": 1,
+          "line_ids": [
+            "l16"
+          ],
+          "row": 2,
+          "rowspan": 1,
+          "text": "0 to 18 in."
+        },
+        {
+          "bbox": [
+            712,
+            1032,
+            1076,
+            1108
+          ],
+          "colspan": 1,
+          "column": 2,
+          "line_ids": [
+            "l20"
+          ],
+          "row": 2,
+          "rowspan": 1,
+          "text": "35 psi"
+        },
+        {
+          "bbox": [
+            109,
+            1112,
+            368,
+            1187
+          ],
+          "colspan": 1,
+          "column": 0,
+          "line_ids": [
+            "l12"
+          ],
+          "row": 3,
+          "rowspan": 1,
+          "text": "Adapter 101b"
+        },
+        {
+          "bbox": [
+            353,
+            1110,
+            721,
+            1190
+          ],
+          "colspan": 1,
+          "column": 1,
+          "line_ids": [
+            "l11"
+          ],
+          "row": 3,
+          "rowspan": 1,
+          "text": "2 in. coupling"
+        },
+        {
+          "bbox": [
+            713,
+            1112,
+            1076,
+            1190
+          ],
+          "colspan": 1,
+          "column": 2,
+          "line_ids": [
+            "l17"
+          ],
+          "row": 3,
+          "rowspan": 1,
+          "text": "180 psi"
+        }
+      ],
+      "id": "t1",
+      "method": "layout + SLANet_plus",
+      "review": true,
+      "score": 0.9974422454833984,
+      "structure": [
+        "<html>",
+        "<body>",
+        "<table>",
+        "<tr>",
+        "<td></td>",
+        "<td></td>",
+        "<td></td>",
+        "</tr>",
+        "<tr>",
+        "<td></td>",
+        "<td></td>",
+        "<td></td>",
+        "</tr>",
+        "<tr>",
+        "<td></td>",
+        "<td></td>",
+        "<td></td>",
+        "</tr>",
+        "<tr>",
+        "<td></td>",
+        "<td></td>",
+        "<td></td>",
+        "</tr>",
+        "</table>",
+        "</body>",
+        "</html>"
+      ]
+    }
+  ],
+  "text_blocks": [
+    {
+      "bbox": [
+        108,
+        58,
+        513,
+        97
+      ],
+      "id": "b1",
+      "layout_ids": [
+        "r4"
+      ],
+      "line_ids": [
+        "l8"
+      ],
+      "normalization_notes": [],
+      "normalized": "TECHNICAL COMPONENT SCHEDULE",
+      "order": 1,
+      "reason": "header layout or short uppercase line above body",
+      "review": true,
+      "text": "TECHNICAL COMPONENT SCHEDULE",
+      "type": "running_header"
+    },
+    {
+      "bbox": [
+        1039,
+        61,
+        1066,
+        92
+      ],
+      "id": "b2",
+      "layout_ids": [
+        "r5"
+      ],
+      "line_ids": [
+        "l26"
+      ],
+      "normalization_notes": [],
+      "normalized": "14",
+      "order": 2,
+      "reason": "isolated margin numeral",
+      "review": true,
+      "text": "14",
+      "type": "page_number"
+    },
+    {
+      "bbox": [
+        109,
+        130,
+        898,
+        164
+      ],
+      "id": "b3",
+      "layout_ids": [
+        "r9",
+        "r16"
+      ],
+      "line_ids": [
+        "l3"
+      ],
+      "normalization_notes": [],
+      "normalized": "LABORATORY FLUIDICS & GAUGE ASSEMBLIES",
+      "order": 3,
+      "reason": "title region or prominent standalone text",
+      "review": true,
+      "text": "LABORATORY FLUIDICS & GAUGE ASSEMBLIES",
+      "type": "heading"
+    },
+    {
+      "bbox": [
+        108,
+        183,
+        964,
+        253
+      ],
+      "id": "b4",
+      "layout_ids": [
+        "r2"
+      ],
+      "line_ids": [
+        "l2",
+        "l1"
+      ],
+      "normalization_notes": [],
+      "normalized": "Standard brass and borosilicate assemblies calibrated for general benchtop testing.\nVerify pressure ratings and coupling dimensions against the inspection table below.",
+      "order": 4,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "Standard brass and borosilicate assemblies calibrated for general benchtop testing.\nVerify pressure ratings and coupling dimensions against the inspection table below.",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        792,
+        314,
+        800,
+        338
+      ],
+      "id": "b5",
+      "layout_ids": [
+        "r3",
+        "r18"
+      ],
+      "line_ids": [
+        "l29"
+      ],
+      "normalization_notes": [],
+      "normalized": "\"",
+      "order": 5,
+      "reason": "possible figure annotation retained",
+      "review": true,
+      "text": "\"",
+      "type": "annotation"
+    },
+    {
+      "bbox": [
+        297,
+        365,
+        321,
+        384
+      ],
+      "id": "b6",
+      "layout_ids": [
+        "r6",
+        "r18"
+      ],
+      "line_ids": [
+        "l27"
+      ],
+      "normalization_notes": [],
+      "normalized": "200o0",
+      "order": 6,
+      "reason": "possible figure annotation retained",
+      "review": true,
+      "text": "200o0",
+      "type": "annotation"
+    },
+    {
+      "bbox": [
+        235,
+        393,
+        256,
+        420
+      ],
+      "id": "b7",
+      "layout_ids": [
+        "r6",
+        "r18"
+      ],
+      "line_ids": [
+        "l28"
+      ],
+      "normalization_notes": [],
+      "normalized": "Peovereom",
+      "order": 7,
+      "reason": "possible figure annotation retained",
+      "review": true,
+      "text": "Peovereom",
+      "type": "annotation"
+    },
+    {
+      "bbox": [
+        277,
+        521,
+        318,
+        544
+      ],
+      "id": "b8",
+      "layout_ids": [
+        "r10",
+        "r6",
+        "r18"
+      ],
+      "line_ids": [
+        "l24"
+      ],
+      "normalization_notes": [],
+      "normalized": "101",
+      "order": 8,
+      "reason": "matched drawing reference",
+      "review": true,
+      "text": "101",
+      "type": "figure_reference"
+    },
+    {
+      "bbox": [
+        838,
+        522,
+        881,
+        557
+      ],
+      "id": "b9",
+      "layout_ids": [
+        "r8",
+        "r18"
+      ],
+      "line_ids": [
+        "l25"
+      ],
+      "normalization_notes": [],
+      "normalized": "102",
+      "order": 9,
+      "reason": "matched drawing reference",
+      "review": true,
+      "text": "102",
+      "type": "figure_reference"
+    },
+    {
+      "bbox": [
+        109,
+        610,
+        737,
+        646
+      ],
+      "id": "b10",
+      "layout_ids": [
+        "r14",
+        "r13"
+      ],
+      "line_ids": [
+        "l4"
+      ],
+      "normalization_notes": [],
+      "normalized": "101a. Rotary Pressure Gauge, brass case, 4 in. dial, Fig. 101",
+      "order": 10,
+      "reason": "catalog row e1",
+      "review": true,
+      "text": "101a. Rotary Pressure Gauge, brass case, 4 in. dial, Fig. 101",
+      "type": "catalog_identifier"
+    },
+    {
+      "bbox": [
+        982,
+        611,
+        1058,
+        649
+      ],
+      "id": "b11",
+      "layout_ids": [
+        "r15",
+        "r13"
+      ],
+      "line_ids": [
+        "l19"
+      ],
+      "normalization_notes": [],
+      "normalized": "$45.00",
+      "order": 11,
+      "reason": "catalog row e1",
+      "review": true,
+      "text": "$45.00",
+      "type": "price"
+    },
+    {
+      "bbox": [
+        109,
+        662,
+        543,
+        698
+      ],
+      "id": "b12",
+      "layout_ids": [
+        "r11",
+        "r13"
+      ],
+      "line_ids": [
+        "l6"
+      ],
+      "normalization_notes": [],
+      "normalized": "101b. Mounting Flange Adapter, 2 in. bore",
+      "order": 12,
+      "reason": "catalog row e2",
+      "review": true,
+      "text": "101b. Mounting Flange Adapter, 2 in. bore",
+      "type": "catalog_identifier"
+    },
+    {
+      "bbox": [
+        982,
+        662,
+        1046,
+        700
+      ],
+      "id": "b13",
+      "layout_ids": [
+        "r15",
+        "r13"
+      ],
+      "line_ids": [
+        "l23"
+      ],
+      "normalization_notes": [],
+      "normalized": "12.50",
+      "order": 13,
+      "reason": "catalog row e2",
+      "review": true,
+      "text": "12.50",
+      "type": "price"
+    },
+    {
+      "bbox": [
+        108,
+        715,
+        715,
+        748
+      ],
+      "id": "b14",
+      "layout_ids": [
+        "r12",
+        "r13"
+      ],
+      "line_ids": [
+        "l5"
+      ],
+      "normalization_notes": [],
+      "normalized": "102a. Differential U-Tube Manometer, 18 in. scale, Fig. 102",
+      "order": 14,
+      "reason": "catalog row e3",
+      "review": true,
+      "text": "102a. Differential U-Tube Manometer, 18 in. scale, Fig. 102",
+      "type": "catalog_identifier"
+    },
+    {
+      "bbox": [
+        980,
+        714,
+        1047,
+        753
+      ],
+      "id": "b15",
+      "layout_ids": [
+        "r15",
+        "r13"
+      ],
+      "line_ids": [
+        "l21"
+      ],
+      "normalization_notes": [],
+      "normalized": "68.00",
+      "order": 15,
+      "reason": "catalog row e3",
+      "review": true,
+      "text": "68.00",
+      "type": "price"
+    },
+    {
+      "bbox": [
+        108,
+        814,
+        516,
+        855
+      ],
+      "id": "b16",
+      "layout_ids": [
+        "r7",
+        "r17"
+      ],
+      "line_ids": [
+        "l7"
+      ],
+      "normalization_notes": [],
+      "normalized": "OPERATING TOLERANCE TABLE",
+      "order": 16,
+      "reason": "title region or prominent standalone text",
+      "review": true,
+      "text": "OPERATING TOLERANCE TABLE",
+      "type": "heading"
+    },
+    {
+      "bbox": [
+        126,
+        893,
+        187,
+        918
+      ],
+      "id": "b17",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l22"
+      ],
+      "normalization_notes": [],
+      "normalized": "Model",
+      "order": 17,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "Model",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        377,
+        894,
+        534,
+        921
+      ],
+      "id": "b18",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l9"
+      ],
+      "normalization_notes": [],
+      "normalized": "Operating Range",
+      "order": 18,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "Operating Range",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        737,
+        894,
+        865,
+        918
+      ],
+      "id": "b19",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l10"
+      ],
+      "normalization_notes": [],
+      "normalized": "Max Pressure",
+      "order": 19,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "Max Pressure",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        125,
+        974,
+        227,
+        1009
+      ],
+      "id": "b20",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l14"
+      ],
+      "normalization_notes": [],
+      "normalized": "Series 101",
+      "order": 20,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "Series 101",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        374,
+        973,
+        489,
+        1011
+      ],
+      "id": "b21",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l13"
+      ],
+      "normalization_notes": [],
+      "normalized": "0 to 120 psi",
+      "order": 21,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "0 to 120 psi",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        735,
+        974,
+        810,
+        1012
+      ],
+      "id": "b22",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l18"
+      ],
+      "normalization_notes": [],
+      "normalized": "150 psi",
+      "order": 22,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "150 psi",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        126,
+        1054,
+        228,
+        1089
+      ],
+      "id": "b23",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l15"
+      ],
+      "normalization_notes": [],
+      "normalized": "Series 102",
+      "order": 23,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "Series 102",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        376,
+        1053,
+        470,
+        1078
+      ],
+      "id": "b24",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l16"
+      ],
+      "normalization_notes": [],
+      "normalized": "0 to 18 in.",
+      "order": 24,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "0 to 18 in.",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        732,
+        1052,
+        800,
+        1094
+      ],
+      "id": "b25",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l20"
+      ],
+      "normalization_notes": [],
+      "normalized": "35 psi",
+      "order": 25,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "35 psi",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        128,
+        1135,
+        251,
+        1159
+      ],
+      "id": "b26",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l12"
+      ],
+      "normalization_notes": [],
+      "normalized": "Adapter 101b",
+      "order": 26,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "Adapter 101b",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        372,
+        1131,
+        500,
+        1174
+      ],
+      "id": "b27",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l11"
+      ],
+      "normalization_notes": [],
+      "normalized": "2 in. coupling",
+      "order": 27,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "2 in. coupling",
+      "type": "paragraph"
+    },
+    {
+      "bbox": [
+        736,
+        1132,
+        809,
+        1162
+      ],
+      "id": "b28",
+      "layout_ids": [
+        "r1"
+      ],
+      "line_ids": [
+        "l17"
+      ],
+      "normalization_notes": [],
+      "normalized": "180 psi",
+      "order": 28,
+      "reason": "body line geometry",
+      "review": false,
+      "text": "180 psi",
+      "type": "paragraph"
+    }
+  ],
+  "unresolved": {
+    "asset_issues": [],
+    "figures": [
+      "f1",
+      "f2"
+    ],
+    "generated_count": 0,
+    "symbols": [],
+    "unordered_blocks": [],
+    "unread_lines": [
+      "l33",
+      "l31",
+      "l30",
+      "l32"
+    ]
+  },
+  "warnings": [],
+  "width": 1200
+}

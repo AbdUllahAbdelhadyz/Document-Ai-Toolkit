@@ -1,0 +1,6 @@
+# Interactive Gradio demo profile (additive on top of CPU .venv or GPU .venv-gpu).
+# Install with matching platform constraints:
+#   CPU env: .\.venv\Scripts\python.exe -m pip install -r requirements-demo.txt -c config\windows-cpu.txt
+#   GPU env: .\.venv-gpu\Scripts\python.exe -m pip install -r requirements-demo.txt -c config\windows-cuda.txt
+gradio==6.34.0
+gradio-client==2.7.2
